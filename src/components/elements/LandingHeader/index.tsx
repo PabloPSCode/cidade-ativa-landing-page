@@ -37,7 +37,7 @@ const Root: React.FC<LandingHeaderRootProps> = ({
     >
       <header
         {...rest}
-        className={clsx("w-full text-foreground", "px-3 max-w-7xl")}
+        className={clsx("w-full text-foreground", "px-3 max-w-6xl")}
       >
         <div
           className={clsx(
@@ -121,7 +121,7 @@ const Nav: React.FC<{ className?: string; children?: React.ReactNode }> & {
     active?: boolean;
   }>;
 } = ({ className, children }) => (
-  <ul className={clsx("flex items-center gap-6 overflow-x-auto w-full", className)}>
+  <ul className={clsx("flex items-center gap-6 overflow-x-auto mx-auto", className)}>
     {children}
   </ul>
 );

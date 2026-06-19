@@ -4,28 +4,28 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {--color-primary-50:  #f0fdf4;}
-@theme {--color-primary-100: #dcfce7;}
-@theme {--color-primary-200: #bbf7d0;}
-@theme {--color-primary-300: #86efac;}
-@theme {--color-primary-400: #4ade80;}
-@theme {--color-primary-500: #009739;}
-@theme {--color-primary-600: #008131;}
-@theme {--color-primary-700: #006628;}
-@theme {--color-primary-800: #004d1f;}
-@theme {--color-primary-900: #003315;}
-@theme {--color-primary-950: #001a0a;}
+@theme {--color-primary-100: #d1fae5;}
+@theme {--color-primary-200: #a7f3d0;}
+@theme {--color-primary-300: #6ee7b7;}
+@theme {--color-primary-400: #34d399;}
+@theme {--color-primary-500: #008A40;}
+@theme {--color-primary-600: #006628;}
+@theme {--color-primary-700: #00522a;}
+@theme {--color-primary-800: #003d1f;}
+@theme {--color-primary-900: #002914;}
+@theme {--color-primary-950: #00140a;}
 
-@theme {--color-secondary-50:  #fffdea;}
-@theme {--color-secondary-100: #fef9c3;}
-@theme {--color-secondary-200: #fef08a;}
-@theme {--color-secondary-300: #fde047;}
-@theme {--color-secondary-400: #facc15;}
-@theme {--color-secondary-500: #ffcc29;}
-@theme {--color-secondary-600: #e6b800;}
-@theme {--color-secondary-700: #cca300;}
-@theme {--color-secondary-800: #997a00;}
-@theme {--color-secondary-900: #665200;}
-@theme {--color-secondary-950: #332900;}
+@theme {--color-secondary-50:  #f7ffe0;}
+@theme {--color-secondary-100: #eeffc2;}
+@theme {--color-secondary-200: #d8ff80;}
+@theme {--color-secondary-300: #b8ff38;}
+@theme {--color-secondary-400: #9ff21c;}
+@theme {--color-secondary-500: #7CFF3A;}
+@theme {--color-secondary-600: #5fdc1f;}
+@theme {--color-secondary-700: #44b012;}
+@theme {--color-secondary-800: #328014;}
+@theme {--color-secondary-900: #1e5210;}
+@theme {--color-secondary-950: #0d2906;}
 
 @theme {--color-tertiary-50:  #eff6ff;}
 @theme {--color-tertiary-100: #dbeafe;}
@@ -88,28 +88,26 @@
 @theme {--color-destructive-950: #2b0009;}
 
 @theme {
-  --color-background: #F6F5F7;  /* light mode */
-  --color-foreground: #1F1F1F;  /* light mode */
-  --color-bg-card: #ffffff;  /* light mode */
-  --color-border-card: #ffffff;  /* light mode */
+  --color-background: #ffffff;
+  --color-foreground: #0E0F12;
+  --color-muted: #4a4f57;
+  --color-bg-card: #ffffff;
+  --color-border-card: #e4e6ea;
 
-    --font-primary: "Work Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
-               Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji",
-               "Segoe UI Emoji", sans-serif;
+  --font-primary: var(--font-montserrat), "Montserrat", ui-sans-serif, system-ui, -apple-system,
+               "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
-  /* Secondary font (e.g., for headings) */
-  --font-secondary: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
-                    Roboto, "Helvetica Neue", Arial, "Noto Sans",
-                    "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+  --font-secondary: var(--font-poppins), "Poppins", ui-sans-serif, system-ui, -apple-system,
+                    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
 }
 
 /* Class override so a `.dark` class wins regardless of system */
 :root.dark {
-  --color-background: #111111;
-  --color-foreground: #FFFEFC;
-  --color-bg-card: #222222;
-  --color-border-card: #444444;
+  --color-background: #0c1a10;
+  --color-foreground: #f5f5f5;
+  --color-bg-card: #1a2e1f;
+  --color-border-card: #2a4030;
 }
 
 
@@ -117,13 +115,18 @@
    box-sizing: border-box;
 }
 
-html{
+html {
   scroll-behavior: smooth;
-  font-family: var(--font-primary);
+}
+
+/* --font-montserrat / --font-poppins are set by Next.js on <body>.
+   Targeting body (not html) ensures the CSS vars are in scope when resolved. */
+body {
+  font-family: var(--font-montserrat), "Montserrat", ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
 h1, h2, h3, h4, h5, h6, button, a {
-  font-family: var(--font-secondary);
+  font-family: var(--font-poppins), "Poppins", ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
 button{

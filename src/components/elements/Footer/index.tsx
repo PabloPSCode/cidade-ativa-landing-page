@@ -35,7 +35,7 @@ const Root: React.FC<FooterRootProps> = ({
       {...rest}
       className={clsx(
         // Container pai em colunas
-        "w-full flex flex-col items-center bg-background text-foreground",
+        "w-full flex flex-col items-center bg-background text-foreground mt-8",
         bordered && "border-t border-foreground/10",
         className
       )}

@@ -15,7 +15,8 @@ export default function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <div className="sticky top-0 z-50">
+    <>
+    <div className="fixed top-0 left-0 right-0 z-50">
       <LandingHeader.Root sticky={false} bordered>
         <LandingHeader.Left>
           <Link href="/" aria-label="CidadeAtiva — início" className="flex items-center">
@@ -78,5 +79,9 @@ export default function SiteHeader() {
         ))}
       </LandingHeader.MobileMenuPanel>
     </div>
+
+    {/* Spacer mantém o conteúdo na posição original, já que o header é fixed. */}
+    <div aria-hidden className="h-[72px]" />
+    </>
   );
 }

@@ -22,6 +22,16 @@ export const faqItems: QuestionItem[] = [
       "A cada ação resolvida a plataforma computa pontos de acordo com os valores atribuídos pela prefeitura. Os cidadãos com mais pontos sobem no ranking e podem ser premiados.",
   },
   {
+    question: "O que são as enquetes da CidadeAtiva?",
+    answer:
+      "As enquetes são consultas públicas criadas pela prefeitura para ouvir a população nas decisões da cidade. A partir de uma pergunta com opções de resposta, cada cidadão registra seu voto e ajuda a definir as prioridades do lugar onde vive.",
+  },
+  {
+    question: "Como participo de uma enquete?",
+    answer:
+      "Basta acessar a plataforma pelo celular ou computador, abrir a enquete disponível e escolher a sua opção. A participação leva apenas alguns segundos e os resultados são exibidos publicamente em tempo real, dentro do prazo definido pela prefeitura.",
+  },
+  {
     question: "Minhas informações ficam públicas?",
     answer:
       "O acompanhamento das solicitações é público para garantir transparência, mas seus dados pessoais são tratados conforme a nossa Política de Privacidade.",
@@ -122,7 +132,6 @@ export const solicitacaoRules: string[] = [
   "Cada solicitação recebe um número de protocolo único e sequencial para acompanhamento público.",
   "Toda solicitação pertence a um tipo (buraco em via pública, lote sujo, descarte incorreto, vandalismo, entre outros) com uma pontuação própria definida pela prefeitura.",
   "Cidadãos comuns podem manter até 3 solicitações em aberto ao mesmo tempo. Ao resolver uma delas, podem cadastrar novas.",
-  "Vereadores e administradores podem cadastrar solicitações sem limite de quantidade.",
   "Para resolver uma situação é obrigatório anexar pelo menos uma foto que comprove a resolução.",
   "Ao ser resolvida, a solicitação muda automaticamente para o status “Resolvida” e tem a data da resolução registrada.",
 ];
@@ -171,6 +180,53 @@ export const enqueteFeatures: InfoItem[] = [
   },
 ];
 
+/* --------------------------------- Sobre -------------------------------- */
+
+export interface PillarItem {
+  title: string;
+  text: string;
+  href: string;
+}
+
+/** Os três pilares da plataforma, cada um com link para sua página detalhada. */
+export const aboutPillars: PillarItem[] = [
+  {
+    title: "Solicitações",
+    text: "Cidadãos registram publicamente problemas de ordem pública — buracos em vias, lotes sujos, descarte incorreto, vandalismo — e acompanham a resolução com total transparência.",
+    href: "/solicitacoes",
+  },
+  {
+    title: "Ranking Cidadão Legal",
+    text: "Quem colabora para resolver as situações da cidade acumula pontos, sobe no ranking e pode ser reconhecido e premiado pela prefeitura.",
+    href: "/cidadao-legal",
+  },
+  {
+    title: "Enquetes",
+    text: "Consultas públicas em que a prefeitura ouve a população e cada cidadão ajuda a definir, com o seu voto, as prioridades da cidade.",
+    href: "/enquetes",
+  },
+];
+
+/** Princípios que orientam a plataforma. */
+export const aboutPrinciples: InfoItem[] = [
+  {
+    title: "Gratuita",
+    text: "Qualquer cidadão pode criar uma conta e usar todos os recursos da plataforma sem nenhum custo.",
+  },
+  {
+    title: "Transparente",
+    text: "Solicitações, resoluções e resultados de enquetes são públicos, garantindo acompanhamento por toda a cidade.",
+  },
+  {
+    title: "Colaborativa",
+    text: "Prefeitura e cidadãos atuam juntos: qualquer pessoa pode registrar e ajudar a resolver as situações do município.",
+  },
+  {
+    title: "Participativa",
+    text: "A população tem voz ativa nas decisões, ajudando a definir para onde vão os esforços e investimentos da cidade.",
+  },
+];
+
 export interface NavLinkItem {
   href: string;
   label: string;
@@ -184,7 +240,7 @@ export const navLinks: NavLinkItem[] = [
 ];
 
 export const footerNavLinks = [
-  { label: "O que é a CidadeAtiva?", href: "/#sobre" },
+  { label: "O que é a CidadeAtiva?", href: "/sobre" },
   { label: "Solicitações", href: "/solicitacoes" },
   { label: "Cidadão Legal", href: "/cidadao-legal" },
   { label: "Enquetes", href: "/enquetes" },

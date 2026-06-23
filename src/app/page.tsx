@@ -82,7 +82,7 @@ export default function Home() {
               </RevealContainer>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-20 items-center">
-                <ZoomContainer once className="rounded-2xl overflow-hidden shadow-xl border border-foreground/10 bg-background">
+                <ZoomContainer once className="rounded-2xl overflow-hidden shadow-xl border border-foreground/10 bg-primary-500 p-4">
                   <Image
                     src={IMAGES.aboutSection}
                     alt="Tela da plataforma CidadeAtiva mostrando uma solicitação e o ranking Cidadão Legal"
@@ -101,15 +101,14 @@ export default function Home() {
                   </RevealContainer>
                   <RevealContainer once delay={2}>
                     <Paragraph
-                      content="A plataforma torna possível e público o cadastro e acompanhamento de questões de ordem pública (solicitações) e estimula a adoção de boas práticas na sua cidade através do ranking Cidadão Legal."
+                      content="A plataforma conta com recursos como solicitações, ranking Cidadão Legal e enquetes para engajar a população e melhorar a cidade."
                       className="text-[#2a2f37]"
                     />
                   </RevealContainer>
-                  <RevealContainer once delay={3}>
-                    <Paragraph
-                      content="Sinta-se à vontade para cadastrar situações como lotes sujos, denúncias, insatisfações e situações semelhantes. Ajude a fazer da sua cidade uma cidade melhor."
-                      className="text-[#2a2f37]"
-                    />
+                  <RevealContainer once delay={4}>
+                    <Link href="/sobre" className={saberMaisClassName}>
+                      Saber mais sobre a plataforma
+                    </Link>
                   </RevealContainer>
                 </div>
               </div>
@@ -133,7 +132,7 @@ export default function Home() {
               <RevealContainer once className="text-center mb-12 max-w-3xl mx-auto">
                 <Subtitle
                   element="h3"
-                  content="Solicitações funcionam como um chamado para registrar uma irregularidade ou uma situação que requer intervenção da prefeitura. Uma solicitação pode ser um buraco em via pública, denúncia de lote sujo, descarte incorreto e situações similares."
+                  content="Solicitações funcionam como um chamado para registrar uma irregularidade ou uma situação que requer intervenção da prefeitura."
                   weight="regular"
                   className="font-secondary text-base md:text-lg leading-relaxed"
                 />
@@ -183,7 +182,7 @@ export default function Home() {
               <RevealContainer once className="text-center mb-12 max-w-3xl mx-auto">
                 <Subtitle
                   element="h3"
-                  content="O Cidadão Legal é aquele cidadão que entende seu papel na sociedade e colabora com a prefeitura na missão de tornar a cidade um lugar melhor para se viver. Nada mais justo do que destacar essas pessoas, por isso desenvolvemos o Ranking Cidadão Legal."
+                  content="Colabore com a prefeitura na missão de tornar a cidade um lugar melhor para se viver."
                   weight="regular"
                   className="font-secondary text-base md:text-lg leading-relaxed"
                 />
@@ -233,7 +232,7 @@ export default function Home() {
               <RevealContainer once className="text-center mb-12 max-w-3xl mx-auto">
                 <Subtitle
                   element="h3"
-                  content="As enquetes são consultas públicas criadas pela prefeitura para ouvir a população nas decisões da cidade. Em poucos segundos, cada cidadão dá sua opinião e ajuda a definir as prioridades do lugar onde vive."
+                  content="As enquetes são consultas públicas criadas pela prefeitura para ouvir a população nas decisões da cidade."
                   weight="regular"
                   className="font-secondary text-base md:text-lg leading-relaxed"
                 />
@@ -289,7 +288,6 @@ export default function Home() {
                 />
               </RevealContainer>
 
-              <ZoomContainer once visibilityAmount={0.15}>
                 <Accordeon
                   questions={faqItems}
                   allowMultiple={false}
@@ -297,7 +295,6 @@ export default function Home() {
                   maxWidthClassName="max-w-3xl"
                   className="mx-auto"
                 />
-              </ZoomContainer>
             </div>
           </Section>
         </div>

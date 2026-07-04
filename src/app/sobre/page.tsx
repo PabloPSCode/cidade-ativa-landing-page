@@ -1,16 +1,16 @@
-import type { Metadata } from "next";
-import Image from "next/image";
-import Link from "next/link";
-import SiteHeader from "@/components/elements/SiteHeader";
-import SiteFooter from "@/components/elements/SiteFooter";
-import { Section } from "@/components/elements/Section";
 import FadeContainer from "@/components/animations-and-loading/FadeContainer";
 import RevealContainer from "@/components/animations-and-loading/RevealContainer";
 import ZoomContainer from "@/components/animations-and-loading/ZoomContainer";
-import Title from "@/components/typography/Title";
-import Subtitle from "@/components/typography/Subtitle";
+import { Section } from "@/components/elements/Section";
+import SiteFooter from "@/components/elements/SiteFooter";
+import SiteHeader from "@/components/elements/SiteHeader";
 import Paragraph from "@/components/typography/Paragraph";
+import Subtitle from "@/components/typography/Subtitle";
+import Title from "@/components/typography/Title";
 import { aboutPillars, aboutPrinciples, IMAGES } from "@/mocks/cidadeAtiva";
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "O que é a CidadeAtiva? — CidadeAtiva",
@@ -203,7 +203,7 @@ export default function SobrePage() {
               className="mt-4 mb-8 text-white/90 text-base md:text-lg"
             />
             <a
-              href="#"
+              href="https://cidadeativaplataforma.plssistemas.com.br/"
               className="inline-flex items-center justify-center rounded-xl bg-white hover:bg-white/90 transition-colors px-8 py-3 text-base font-semibold text-primary-600 font-secondary shadow-lg"
             >
               Acessar plataforma

@@ -1,17 +1,17 @@
-import Image from "next/image";
-import Link from "next/link";
-import SiteHeader from "@/components/elements/SiteHeader";
-import SiteFooter from "@/components/elements/SiteFooter";
-import { Section } from "@/components/elements/Section";
 import FadeContainer from "@/components/animations-and-loading/FadeContainer";
+import RevealContainer from "@/components/animations-and-loading/RevealContainer";
 import ScrollFrameSequence from "@/components/animations-and-loading/ScrollFrameSequence";
 import ZoomContainer from "@/components/animations-and-loading/ZoomContainer";
-import RevealContainer from "@/components/animations-and-loading/RevealContainer";
-import Title from "@/components/typography/Title";
-import Subtitle from "@/components/typography/Subtitle";
-import Paragraph from "@/components/typography/Paragraph";
+import { Section } from "@/components/elements/Section";
+import SiteFooter from "@/components/elements/SiteFooter";
+import SiteHeader from "@/components/elements/SiteHeader";
 import { Accordeon } from "@/components/miscellaneous/Accordeon";
+import Paragraph from "@/components/typography/Paragraph";
+import Subtitle from "@/components/typography/Subtitle";
+import Title from "@/components/typography/Title";
 import { faqItems, IMAGES } from "@/mocks/cidadeAtiva";
+import Image from "next/image";
+import Link from "next/link";
 
 const saberMaisClassName =
   "inline-flex items-center justify-center w-fit rounded-xl border-2 border-primary-500 text-primary-600 hover:bg-primary-500 hover:text-white transition-colors px-7 py-3 text-base font-semibold font-secondary";
@@ -51,7 +51,7 @@ export default function Home() {
               />
               <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
                 <a
-                  href="#"
+                  href="https://cidadeativaplataforma.plssistemas.com.br/"
                   className="inline-flex items-center justify-center rounded-xl bg-primary-500 hover:bg-primary-600 transition-colors px-8 py-3 text-base font-semibold text-white font-secondary shadow-lg"
                 >
                   Acessar plataforma

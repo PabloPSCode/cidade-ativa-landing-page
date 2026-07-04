@@ -1,10 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import LandingHeader from "@/components/elements/LandingHeader";
+import { IMAGES, navLinks } from "@/mocks/cidadeAtiva";
 import Image from "next/image";
 import Link from "next/link";
-import LandingHeader from "@/components/elements/LandingHeader";
-import { navLinks, IMAGES } from "@/mocks/cidadeAtiva";
+import { useState } from "react";
 
 /**
  * Cabeçalho compartilhado entre a landing page e as páginas internas
@@ -42,7 +42,7 @@ export default function SiteHeader() {
 
         <LandingHeader.Right>
           <a
-            href="#"
+            href="https://cidadeativaplataforma.plssistemas.com.br/"
             className="hidden md:inline-flex items-center justify-center rounded-lg bg-primary-500 hover:bg-primary-600 transition-colors px-4 py-2 text-sm font-semibold text-white font-secondary"
           >
             Acessar plataforma
@@ -58,7 +58,7 @@ export default function SiteHeader() {
         open={menuOpen}
         cta={
           <a
-            href="#"
+            href="https://cidadeativaplataforma.plssistemas.com.br/"
             className="flex w-full items-center justify-center rounded-lg bg-primary-500 hover:bg-primary-600 transition-colors px-4 py-3 text-sm font-semibold text-white font-secondary mt-2"
             onClick={() => setMenuOpen(false)}
           >

@@ -1,20 +1,20 @@
+import FadeContainer from "@/components/animations-and-loading/FadeContainer";
+import RevealContainer from "@/components/animations-and-loading/RevealContainer";
+import { Section } from "@/components/elements/Section";
+import SiteFooter from "@/components/elements/SiteFooter";
+import SiteHeader from "@/components/elements/SiteHeader";
+import StepsList from "@/components/elements/StepsList";
+import Paragraph from "@/components/typography/Paragraph";
+import Subtitle from "@/components/typography/Subtitle";
+import Title from "@/components/typography/Title";
+import {
+    cidadaoLegalPoints,
+    IMAGES,
+    rankingSteps,
+} from "@/mocks/cidadeAtiva";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import SiteHeader from "@/components/elements/SiteHeader";
-import SiteFooter from "@/components/elements/SiteFooter";
-import StepsList from "@/components/elements/StepsList";
-import { Section } from "@/components/elements/Section";
-import FadeContainer from "@/components/animations-and-loading/FadeContainer";
-import RevealContainer from "@/components/animations-and-loading/RevealContainer";
-import Title from "@/components/typography/Title";
-import Subtitle from "@/components/typography/Subtitle";
-import Paragraph from "@/components/typography/Paragraph";
-import {
-  rankingSteps,
-  cidadaoLegalPoints,
-  IMAGES,
-} from "@/mocks/cidadeAtiva";
 
 export const metadata: Metadata = {
   title: "Cidadão Legal — CidadeAtiva",
@@ -144,7 +144,7 @@ export default function CidadaoLegalPage() {
               className="mt-4 mb-8 text-white/90 text-base md:text-lg"
             />
             <a
-              href="#"
+              href="https://cidadeativaplataforma.plssistemas.com.br/"
               className="inline-flex items-center justify-center rounded-xl bg-white hover:bg-white/90 transition-colors px-8 py-3 text-base font-semibold text-primary-600 font-secondary shadow-lg"
             >
               Acessar plataforma
